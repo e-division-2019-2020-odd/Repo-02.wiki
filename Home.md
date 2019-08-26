@@ -1,0 +1,10 @@
+
+|mathematics|marks|
+|--|--|
+|differntiation|40|
+|matrices and determinanats|30|
+|integration|50|
+
+
+
+![..](https://online-learning.harvard.edu/sites/default/files/styles/header/public/course/bigstock-123382757-1280x640.jpg?itok=73Kijdht)
