@@ -1,4 +1,4 @@
-### ENGINEERS: NAVEEN RAKARADDI,SAINATH DODAMANI,PRIYANKA RAYANGOUDAR,SUDARSHAN
+###  ENGINEERS: NAVEEN RAKARADDI,SAINATH DODAMANI,PRIYANKA RAYANGOUDAR,SUDARSHAN
 ***
 
 ### CLIENTS:
@@ -28,4 +28,10 @@
 |12.|Do you want any extra features in the machine?|The machne should carry load easily and it should be light weight|Constraints|
 |13.|When do you want the machine to be delivered?|Machine should be ready by 2-3 weeks|Constraints|
 
+ ## FRAMING OBJECTIVES
+* Designing the machine which will load and unload the goods.
+* It should be strong enough to carry goods.
+* The machine should be semi-automatic.
+* The machine should be mobile.
 
+## PRIORITY TABLE 
