@@ -1,6 +1,12 @@
 ### ENGINEERS: NAVEEN RAKARADDI,SAINATH DODAMANI,PRIYANKA RAYANGOUDAR,SUDARSHAN
+***
+
 ### CLIENTS:
+***
+
 ### USERS: INDUSTRIES AND FACTORIES
+***
+
 
 
 
@@ -21,3 +27,5 @@
 |11.|Would you like to have alarm system when the work is done?|It would be easy for me to get to know when the work is done|Function|
 |12.|Do you want any extra features in the machine?|The machne should carry load easily and it should be light weight|Constraints|
 |13.|When do you want the machine to be delivered?|Machine should be ready by 2-3 weeks|Constraints|
+
+
