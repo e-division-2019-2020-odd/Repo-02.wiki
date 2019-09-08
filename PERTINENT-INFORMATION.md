@@ -237,6 +237,97 @@ TABLE NAME:EXISTING SOLUTIONS
 |3|ROLLER CHAIN,MOTORS,CONVEYOR BELT,STEELSHEET(POWERED ROLLER CONVEYOR)|ROLLER CONVEYOR IS MECHANICAL EQUIPMENT THAT USES THE GRAVITY/MANUALLY  TO ASSIST PRODUCT MOVEMENT  AND MOVES MATERIALS FROM ONE LOCATION TO ANOTHER AND OPERATORS CAN PUSH THE PRODUCTS TO DESIRED LOCATION|https://youtu.be/W3jkdnOHGkg|
 |4|BODY ,OVERHEAD GUARD AND HYDRAULIC LIFT,MAST,CARRIAGE|HERE WITH THERE IS A USE OF HYDRAULIC AND WITH THE HELP OF THAT THE MACHINE IS LOADED AND PLACED IN A DESIRED LOCATION|https://youtu.be/ZcATrAwOG64|
 
+
+DIY PROJECTS
+1.DIY CRANE (https://funprojects.blog/2017/04/10/arduino-crane/)
+A crane is a type of machine, generally equipped with a hoist rope, wire ropes or chains, and sheaves, that can be used both to lift and lower materials and to move them horizontally. It is mainly used for lifting heavy things and transporting them to other places. The device uses one or more simple machines to create mechanical advantage and thus move loads beyond the normal capability of a human. Cranes are commonly employed in the transport industry for the loading and unloading of freight, in the construction industry for the movement of materials, and in the manufacturing industry for the assembling of heavy equipment.
+
+![diy crane](https://i.ytimg.com/vi/Ix5G24kvWZc/maxresdefault.jpg)
+
+                Components
+Arduino Mega (Uno or equivalent could also be used).
+generic motor/servo shield
+breadboard
+Webcam mount (with 2 servos)
+4 buttons and 4 resistors (10KΩ whatever you have).
+jumpers
+K'Nex pieces
+String or wire to support the servos to the structure
+
+2.DRUM HANDLING EQUIPMENT
+Drum Handling Equipment
+Drum Handling Equipment is made as per the standard quality and provides work as per the requirements of the customers. We manufacture and supply these products to our customers at wide range. They are known for their unique features like durability, efficiency and long life service. These machines can be availed by our customers at market price. These equipments are perfectly designed as per client’s choice and which works very fast.
+
+![DRUM HANDLING EQUIPMENT](https://2.imimg.com/data2/DG/EO/MY-2136002/hydraulic-drum-carrier-250x250.jpg)
+
+Features:
+
+Easy maintenance
+Optimum performance
+Durable standards
+
+Specifications:
+Capacity 400 kg
+For manipulating 210 litre steel or L and XL ring
+plastic drums from horizontal to vertical and vice-versa.
+Hinged tines lock automatically when lowered to ground in horizontal position.
+Ideal for loading/unloading drums stored horizontally on drum racking and stands.
+Suitable for loading drums onto vehicles.
+
+3.PICK AND PLACE(https://www.elprocus.com/pick-n-place-robot/)
+
+The basic function of a pick and place robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the linear and rotational movement of the body and Degrees of movement imply the number of axis the body can move.
+
+![.](https://github.com/e-division-2019-2020-odd/Repo-03/raw/master/Pick-and-Place-Robot.jpg)
+
+Components
+
+A Rover : It is the main body of the robot consisting of several rigid bodies like a cylinder or a sphere, joints and links. It is also known as a manipulator.
+End Effectors : It is the body connected to the last joint of the rover which is used for the purpose of gripping or handling objects. It can be an analogy to the arm of a human being.
+Actuators : They are the drivers of the robot. It actually actuates the robot. It can be any motor like servo motor, stepper motor or pneumatic or hydraulic cylinders.
+Sensors: They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole. Sensors involve touch sensors, IR sensor etc.
+Controller : It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effectors.
+
+4.MINI FORKLIFT(https://www.instructables.com/id/Tiger-Forklift/)
+
+The robot is based on the design of a forklift. The purpose was to create an engineering project to encourage individuals with different skill sets to form cooperative teams to design, fabricate and operate a robot.It has to complete the simple task of picking up wooden cubes with dimensions 3.5 by 3.5 by 3.5 inches and dropping the cubes in a bin with diameter of 36 inches and height of 18 inches.
+
+![..](https://www.clarkesofcavan.ie/wp-content/uploads/2018/09/TS-BG56580_1.jpg)
+
+COMPONENTS
+
+CAB:
+The cab is the central part of the forklift. The cab contains the steering wheel, brake and gas pedals, mast controls and gauges. It is also where the safety devices are located for the forklift.
+
+CARRIAGE:
+The carriage mounts the forks to the mast and serves as a support structure for the forklift.
+
+MAST:
+The mast is the part of the forklift that lifts and lowers the load. Different types of masts lift the load to different heights.
+
+LOAD BACKREST:
+The load backrest is designed to keep the load from falling toward the driver. The load rests against a flat surface and allows for safe loading and unloading.
+
+FORKS:
+The forks are long extensions (like arms) that are attached to the carriage. They are used to support the load from the bottom. They come in a variety of widths and adjust from right to left on the carriage.
+
+5.PICK AND PLACE(https://www.instructables.com/id/Pick-Place-Robot/)
+
+This robot is designed to lift heavy weights. It can be used in Hazardous condition. It is solar powered and can be manually charged. It is operated by RC remote because it can operate up to 1km range.
+
+![,,](https://github.com/e-division-2019-2020-odd/Repo-03/raw/master/FK4K62VJ6QQSLJJ.LARGE.jpg)
+
+Surface mount components are placed along the front (and often back) faces of the machine. Most components are supplied on paper or plastic tape, in tape reels that are loaded onto feeders mounted to the machine. Larger integrated circuits (ICs) are sometimes supplied arranged in trays which are stacked in a compartment. More commonly ICs will be provided in tapes rather than trays or sticks. Improvements in feeder technology mean that tape format is becoming the preferred method of presenting parts on an SMT machine.
+
+Early feeder heads were much bulkier, and as a result it was not designed to be the mobile part of the system. Rather, the PCB itself was mounted on a moving platform that aligned the areas of the board to be populated with the feeder head above
+
+Conveyor belt
+Through the middle of the machine there is a conveyor belt, along which blank PCBs travel, and a PCB clamp in the center of the machine. The PCB is clamped, and the nozzles pick up individual components from the feeders/trays, rotate them to the correct orientation and then place them on the appropriate pads on the PCB with high precision. High end machines can have multiple conveyors to produce multiple same or different kind of products simultaneously.
+
+
+
+
+
 REFERENCES
 1. 1.-https://www.kimberleyports.wa.gov.au 
 1. 1.-https://www.seweurodrive.de
