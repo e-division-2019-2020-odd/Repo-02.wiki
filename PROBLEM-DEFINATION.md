@@ -33,5 +33,6 @@
 * It should be strong enough to carry goods.
 * The machine should be semi-automatic.
 * The machine should be mobile.
-
+* The machine should be power efficient.
 ## PRIORITY TABLE 
+
