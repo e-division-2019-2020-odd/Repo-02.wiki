@@ -1,4 +1,4 @@
-###  ENGINEERS: NAVEEN RAKARADDI,SAINATH DODAMANI,PRIYANKA RAYANGOUDAR,SUDARSHAN
+###  ENGINEERS: NAVEEN RAKARADDI,SAINATH DODAMANI,PRIYANKA RAYANGOUDAR,SUDARSHAN WAGHMARE
 ***
 
 ### CLIENTS:
@@ -31,8 +31,34 @@
  ## FRAMING OBJECTIVES
 * Designing the machine which will load and unload the goods.
 * It should be strong enough to carry goods.
-* The machine should be semi-automatic.
+* The machine should be cost efficient.
 * The machine should be mobile.
 * The machine should be power efficient.
 ## PRIORITY TABLE 
+|Objectives|Strong|Cost efficient|Power efficient|Mobile|Score|
+|--|--|--|--|--|--|
+|Strong|***|1|1|0|2|
+|Cost efficient|0|***|0|1|1|
+|Power efficient|1|1|***|1|3|
+|Mobile|0|0|0|***|0|
 
+## VERSION 1.1
+Design a loading and unloading machine that will load and unload goods. The machine should be strong enough to carry the goods. The machine should be cost efficient i.e.., the machine should cost less than Rs 4000. The machine should be power efficient. The machine should be mobile.
+
+## IDENTIFYING CONSTRAINTS 
+* The machine should have dimensions 2*4 feet.
+* The cost of the machine should cost less than Rs 4000.
+* Materials like aluminium should be used to build the machine.
+* The machine should be delivered within 2-3 weeks.
+
+## VERSION 1.2
+Design a loading and unloading machine that will load and unload goods. The machine should be strong enough to carry goods. The machine should be cost efficient i.e.., the machine should cost less than Rs 4000. The machine should be power efficient. The machine should be mobile. The dimensions of machine should be 2*4 feet. Materials like aluminium should be used to build the machine. It should cost less than Rs 4000 and the machine should be delivered within 2-3 weeks.
+
+## IDENTIFYING FUNCTIONS
+* The machine should load/unload atleast 3 goods.
+* The machine should have backup power system.
+* The machine should have alarm system.
+* The machine should be able to carry load easily.
+
+## VERSION 1.3  
+Design a loading and unloading machine that will load and unload goods. The machine should be strong enough to carry goods. The machine should be cost efficient. The machine should be power efficient. The machine should be mobile. The dimensions of machine should be 2*4 feet. Materials like aluminium should be used to build the machine. It should be less than Rs 4000 and the machine should be delivered within 2-3 weeks. The machine should load/unload atleast 3 goods. The machine should have backup power system. The machine have alarm system. The machine should be able to carry load easily.   
