@@ -333,7 +333,7 @@ Through the middle of the machine there is a conveyor belt, along which blank PC
 |BATTERY 9V|126/-|https://www.amazon.in/Teflon-9V-Hi-Battery-Connector/dp/B01LYR2SH9/ref=sr_1_19?keywords=9v+battery+for+arduino&qid=1568019004&s=gateway&sr=8-19|
 |WOODEN BOARD|299/-|https://www.amazon.in/Ivei-Yourself-Plain-Mdfcoasters-Activity/dp/B01AUL44ZK/ref=sr_1_2?crid=24RN7O09I4OX5&keywords=wooden+board+for+diy&qid=1568019163&s=gateway&sprefix=WOODEN+BOARD+%2Caps%2C304&sr=8-2|
 |PNEUMATIC TYRE|302/-|https://www.amazon.in/Keyes-Durable-Rubber-Tires-Spoke/dp/B00O6UK2IA/ref=sr_1_1?keywords=SMALL+TYRE+for+project&qid=1568019396&s=gateway&sr=8-1|
-
+|TOTAL COST|2400/-|
 
 
 
