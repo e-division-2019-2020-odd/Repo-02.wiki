@@ -15,7 +15,7 @@
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINTS/FUNCTION|
 |--|--|--|--|
 |1.|What kind of machine do you want?|A machine which can load and unload goods.|Objective|
-|2.|What kind of goods do you want to load and unload using the machine?|Bags of cement and bricks|Objective|
+|2.|What kind of goods do you want to load and unload using the machine?|To load and unload bricks|Objective|
 |3.|What should be the size of the machine?|Machine should be 2*4 feet|Constraint|
 |4.|Do you want the machine to be movable or fixed at one place?|It should be movable|Function|
 |5.|How many goods do you want the machine to load/unload at a time?|Machine should load/unload atleast 3 goods|Function|
