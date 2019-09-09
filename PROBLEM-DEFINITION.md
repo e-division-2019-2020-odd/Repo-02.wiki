@@ -55,7 +55,7 @@ Design a loading and unloading machine that will load and unload goods. The mach
 Design a loading and unloading machine that will load and unload goods. The machine should be strong enough to carry goods. The machine should be cost efficient i.e.., the machine should cost less than Rs 4000. The machine should be power efficient. The machine should be mobile. The dimensions of machine should be 2*4 feet. Materials like aluminium should be used to build the machine. It should cost less than Rs 4000 and the machine should be delivered within 2-3 weeks.
 
 ## IDENTIFYING FUNCTIONS
-* The machine should load/unload atleast 3 goods.
+* The machine should load/unload atleast 3 goods at a time.
 * The machine should have backup power system.
 * The machine should have alarm system.
 * The machine should be able to carry load easily.
