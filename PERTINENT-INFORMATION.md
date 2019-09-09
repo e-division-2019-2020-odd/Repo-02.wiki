@@ -345,7 +345,7 @@ REFERENCES
 1. 1.-https://www.automationworld.com 
 1. 1.-https://www.conveyco.co.za 
 1. 1.-https://acgconveyors.com 
-1. 1.-https//www.thomasnet.com
+1. 1.-https://www.thomasnet.com
 1. 1.-https://www.theengineerspost.com 
 1. 1.-https://www.custompartnet.com
 1. 1.-https://torcanlift.com/what-is-forklift-working-mechanism-where-it-is-used/
