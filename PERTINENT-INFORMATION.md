@@ -324,6 +324,17 @@ Early feeder heads were much bulkier, and as a result it was not designed to be 
 Conveyor belt
 Through the middle of the machine there is a conveyor belt, along which blank PCBs travel, and a PCB clamp in the center of the machine. The PCB is clamped, and the nozzles pick up individual components from the feeders/trays, rotate them to the correct orientation and then place them on the appropriate pads on the PCB with high precision. High end machines can have multiple conveyors to produce multiple same or different kind of products simultaneously.
 
+|COMPONENTS|COST ESTIMATION|SOURCE|
+|--|--|--|
+|CONVEYOR BELT|299/-|https://www.amazon.in/Pieces-Pulley-Wheels-48inch-TechDelivers/dp/B07J44TJD7/ref=sr_1_1?crid=2LK83ZHO5JS8D&keywords=conveyor+belt+for+project&qid=1568018469&s=gateway&sprefix=CONVEYOR+%2Caps%2C361&sr=8-1|
+|DC MOTOR|149/-|https://www.amazon.in/Generic-E_14009429-Gearmotor-Arduino-14009429Mg/dp/B01DAA6DD4/ref=sr_1_1?crid=2WSNKYYYTRNK7&keywords=dc+motors+for+project&qid=1568018548&s=gateway&sprefix=DC+MOTOR%2Caps%2C341&sr=8-1|
+|IR SENSOR|126/-|https://www.amazon.in/Silicon-Techno-Labs-Proximity-Sensor/dp/B010VJTIEI/ref=sr_1_3?crid=37DQMAMJ81ZIR&keywords=ir+sensor+project&qid=1568018730&s=gateway&sprefix=IR+for+project%2Caps%2C317&sr=8-3|
+|ARDUINO MEGA2560|1099/-|https://www.amazon.in/gp/slredirect/picassoRedirect.html/ref=pa_sp_atf_aps_sr_pg1_1?ie=UTF8&adId=A0894635ARD1BAVW1417&url=%2FRobo-India-Arduino-Compatible-Board%2Fdp%2FB01MDTOZ0L%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2R92ZDLV6KWFO%26keywords%3Darduino%2Bmega%2B2560%26qid%3D1568018886%26s%3Dgateway%26sprefix%3DARDUINO%2BME%252Caps%252C293%26sr%3D8-1-spons%26psc%3D1&qualifier=1568018886&id=6656504126751794&widgetName=sp_atf|
+|BATTERY 9V|126/-|https://www.amazon.in/Teflon-9V-Hi-Battery-Connector/dp/B01LYR2SH9/ref=sr_1_19?keywords=9v+battery+for+arduino&qid=1568019004&s=gateway&sr=8-19|
+|WOODEN BOARD|299/-|https://www.amazon.in/Ivei-Yourself-Plain-Mdfcoasters-Activity/dp/B01AUL44ZK/ref=sr_1_2?crid=24RN7O09I4OX5&keywords=wooden+board+for+diy&qid=1568019163&s=gateway&sprefix=WOODEN+BOARD+%2Caps%2C304&sr=8-2|
+|PNEUMATIC TYRE|302/-|https://www.amazon.in/Keyes-Durable-Rubber-Tires-Spoke/dp/B00O6UK2IA/ref=sr_1_1?keywords=SMALL+TYRE+for+project&qid=1568019396&s=gateway&sr=8-1|
+
+
 
 
 
