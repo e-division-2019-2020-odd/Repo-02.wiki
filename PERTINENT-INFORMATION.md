@@ -1,9 +1,11 @@
 **LOADING UNLOADING MACHINE**
 
 **Need statement:**
+
  One of the warehouses in your town likes to go for automation of loading unloading goods. You have to design a machine that detects when a goods vehicles parked and then loads as per the requirements.
 
-THE ACTUAL PROBLEM:
+**THE ACTUAL PROBLEM:**
+
  Moving goods inside your warehouse and storing them in a rational way is a major challenge –but the process of actually getting the goods inside the first place is also filled with potential problems. High costs, queing and inefficiency can all arises when you are not unloading optimally, as the worker has to do the same work again they starts losing interest and pleasure in the work. The work becomes monotonous in nature and there arises a lack of responsibility in carrying goods which causes loss to the manufacturer so with increasing technology it is very necessary to build a machine which load and unload goods automatically/manually, save time and reduces the cost or requirement of labourers .That’s why making the process as smooth and quick as possible can have a positive ‘knock-on’ effect.
                                                                                                       [1]
 
@@ -13,7 +15,8 @@ THE ACTUAL PROBLEM:
 
 
 
-INTRODUCTION OF LOADING AND UNLOADING MACHINE
+**INTRODUCTION OF LOADING AND UNLOADING MACHINE**
+
 
 Unloading means removing the goods from truck or cargo. Unloading of goods is often required when the goods are delivered to the customer. When the goods are bulky and complex, poor handling of the goods can often cause damage to the goods and hence this task is often outsourced to the transporting facilities by the companies.
 
@@ -28,32 +31,41 @@ The moving companies provide suitable transportation vehicles like trucks to ens
                                                                      
 
 
-*WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM?
+***WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM?**
+
 
 1. The interaction is automatic with low noise-motor should be connected to the machine, so that they don’t have noise problem.
 2. Material used must not be sensitive/delicate one-we should manufacture the machine by using the materials for rough use.
 3. Consumption of time is high-should manufacture that kind of machine where time consumption is less and require less labour.
 4. The cost of machine components is expensive-we have to design the machine in low cost and good efficiency.
-5. Weight of the machine should be minimum-we have to use less material and quantity of motor.                                      
+5. Weight of the machine should be minimum-we have to use less material and quantity of motor.
+                                      
                                                                                     [3]
 
-EXISTING SOLUTIONS FOR LOADING AND UNLOADING MACHINE
+**EXISTING SOLUTIONS FOR LOADING AND UNLOADING MACHINE**
 
-1.	BOX LOADING CONVEYOR
 
-Product Description
+1.	**BOX LOADING CONVEYOR**
+
+
+**Product Description**
+
 
  This Box Loading Conveyor has the ability to having the 15 Box of 1 kg. To 50 kg. In 1 min. This is having the ability to low worker for Loading and Unloading. It is capable to loading any type of Boxes.
 •	Box Loading Conveyor will arrange in the truck 15 feet.
 •	Box Loading Conveyor is Height Adjustable.
 •	This is Movable Conveyor.
 •	Speed Adjustable Drive. 
+
                                                                                     [4]
-COMPONENT
+
+**COMPONENT**
+
 
 1.	Motor
 Electric motor: A motor is a device which converts electrical energy into mechanical energy.
 Principle of motor: A motor works on the principle that when a rectangular coil is placed in a magnetic field and current is passed through it. A force acts on the coil which rotates it continuously.
+
                                                                                     [5]
 
 2.	CONVEYOR BELT
@@ -63,6 +75,7 @@ Principle of motor: A motor works on the principle that when a rectangular coil 
 •	Conveyor Belt is usually used in the transportation of bulk materials like coal, sand, grain, etc. can be conveyed effortlessly without any hassle.
 •	Belt conveyor systems comprise of two or more pulleys, the conveyor belt— rotate around them.
 •	To move the belt forward, one or two pulleys are powered. The powered pulley is called “drive pulley,” the unpowered one is known as “idler pulley. The mechanism between these powered pulleys and idler pulleys work for Belt Conveyor System.
+
                                                                                     [6]
 
 3. BATTERY 
@@ -90,24 +103,30 @@ Benefits:-
 .                                                  fig 1.1 BOX LOADING CONVEYOR
 
 
-2.	BAG STACKER CONVEYOR
+2.	**BAG STACKER CONVEYOR**
+
  
-PRODUCT DISCRIPTION
+**PRODUCT DESCRIPTION**
+
 
 	It is suitable for truck loader and also for stacking up to height 12 ft. it is custom made.
 	We can supply as per your required capacity, length mainly it is used for P.P. or Jute bags.
 	It also having the low operation and maintenance costs. For easy movement there is provision of the pneumatic and polymer wheels.
+
                                                                                       [10]
 
-COMPONENTS
+**COMPONENTS**
+
 
 1.	MOTORS
  Electric motor: A motor is a device which converts electrical energy Into mechanical 
 Principle of motor: A motor works on the principle that when a rectangular coil is placed in a magnetic field and current is passed through it. A force acts on the coil which rotates it continuously.
+
                                                                                       [11]
 
 2.	PNEUMATIC TYRE
 A pneumatic, or air-filled, tire is made of an airtight inner core filled with pressurized air. A tread, usually reinforced with steel belting or other materials, covers this inner core and provides the contact area with the road. The pressure of the air inside the tire is greater than atmospheric air pressure, so the tire remains inflated even with the weight of a vehicle resting on it. The tire’s air pressure provides resistance against forces that try to deform the tire, but it gives to a certain degree -a cushioning effect as the tire hits bumps in the road.
+
                                                                                       [12] 
 
 3.	CONVEYOR BELT
@@ -117,6 +136,7 @@ A pneumatic, or air-filled, tire is made of an airtight inner core filled with p
                                                                                       
 *WORKING PRINCIPLE
    The main component of bag stack conveyor is conveyor belt which helps to place the goods from one place to other.
+
                                                                                         [13] 
 
 4. AUTOMATED SENSORS 
@@ -125,33 +145,42 @@ A sensor is a transducer or electromechanical device that converts a mechanical 
 
 *WORKING PRINCIPLE
 Here the goods are sensed automatically and the goods are reached to a desired location.
+
                                                                                         [14]
    
 BENEFITS
 *It is used to load the bags or boxes to truck. It is having the hydraulic lifting arrangement manual and power pack as per clients requirements.
 	It saves the maintenance cost along with spares cost compare to Slat chain conveyor.
-	It is easy to install, required less space, low operation costs, less wear and tear. It can be customized as per clients demand.                                                                                  
+	It is easy to install, required less space, low operation costs, less wear and tear. It can be customized as per clients demand. 
+                                                                                 
                                                                                         [15]
  ![bag stacker](https://i.pinimg.com/originals/b1/5f/00/b15f0063a4b5623b27b8d669fd94a1ee.jpg)
                                                      Fig 2.1 BAG STACKER CONVEYOR
 
-3. POWERED ROLLER CONVEYOR
+3**. POWERED ROLLER CONVEYOR**
 
-PRODUCT DESCRIPTION
+
+**PRODUCT DESCRIPTION**
+
+
 This conveyor is comprised of strap rollers and automatic movement system. The offered conveyor is used in a normal package, which is 2.5 times quicker than the conventional conveyors. Also, the conveyor has optional-auto feeding and auto eject accessible on custom requirements. Additionally, this conveyor is built and developed adhering to industry standards. Furthermore, our professionals opt for strict quality inspection on the conveyor to ensure that it offers flawless performance.  These are mechanical devices or assemblies that transport material with minimal effort. While there are many different kinds of conveyor systems, they usually consist of a frame that supports either rollers, wheels, or a belt, upon which materials move from one place to another. They may be powered by a motor, by gravity, or manually. These material handling systems come in many different varieties to suit the different products or materials that need to be transported.
+
                                                                                         [16]
 ![power roller conveyor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv3tpUR204gH0SyaSmftgil96eQFwNZngMv1aYjletPB8cu1Sg)
                   Fig 3.1 POWERED ROLLER CONVEYOR
 
-COMPONENTS
+**COMPONENTS**
+
 
 1.	CONVEYOR BELT
 These are material handling systems that use continuous belts to convey products or material. The belt is extended in an endless loop between two end-pulleys.  Usually, one or both ends have a roll underneath. The conveyor belting is supported by either a metal slider pan for light loads where no friction would be applied to the belt to cause drag or on rollers. Power is provided by motors that use either variable or constant speed reduction gears.
 The belts themselves can be made from numerous materials, which should correspond to the conditions under which the belt will be operating. Common conveyor belting materials include rubber, plastic, leather, fabric, and metal. Transporting a heavier load means a thicker and stronger construction of conveyor belting material is required. Belt conveyors are typically powered and can be operated at various speeds depending on the throughput required. The conveyors can be operated horizontally or can be inclined as well. Belt conveyors can be troughed for bulk or large materials.
+
                                                                                          [17]
 
 2.	ROLLER CHAIN
 Roller chain are mounted in frames to convey product either by gravity or manually. Key specifications include the roller diameter and axle center dimensions. Roller conveyors are used primarily in material handling applications such as on loading docks, for baggage handling, or on  assembly  lines among many others. The rollers are not powered and use gravity, if inclined, to move the product, or manually if mounted horizontally. The conveyors can be straight or curved depending on the application and available floor space.
+
                                                                                          [18]
 
 3.	SPIN STEEL SHEET
@@ -159,19 +188,23 @@ Roller chain are mounted in frames to convey product either by gravity or manual
 BENEFITS
 *Minimum labour is required.
 *Maximum work done in minimum time.
-*Easy to move.                                                                          [19]
+*Easy to move.    
+                                                                      [19]
  
 
                        
 
-4. FORK LIFT
-Product Description
+4.** FORK LIFT**
+
+**Product Description**
 Being a quality oriented organization, our company provides standard quality array of Fork Lift. .Forked Vehicle
 Forked vehicle is very popular type of AGV because of their versatility And   flexibility , it can handle many type of load such as pallet, racks, trays and cart   because  of that ability forked vehicle are an excellent solution for applications where changes to the facility are expected during the life of the AGV system. These AGVs can easily be reconfigured to handle new and/or Additional tasks. This type of vehicle is best when interfacing with a few different type of pick and drop point for example, conveyor, floor and racking stand. 
+
                                                                                          [20]
 
 
-Components
+**Components**
+
 
 1. TRUCK FRAME
 Truck Frame is the most vital component which forms the base of the machine. All of the key components of the forklift including wheels,
@@ -219,7 +252,7 @@ Features:
 
                                                                        Fig 4.1 FORK LIFT
 
-ADVANTAGES OF ABOVE EXISTING SOLUTION
+**ADVANTAGES OF ABOVE EXISTING SOLUTION**
 1.	Cycle time reduces and remain constant
 2.	Less maintenance needed
 3.	Less manual operations
@@ -230,7 +263,7 @@ ADVANTAGES OF ABOVE EXISTING SOLUTION
 
 TABLE NAME:EXISTING SOLUTIONS
 
-|SLNO|COMPONENTS|WORKING PRINCIPLE|LINKS|
+|**SLNO**|**COMPONENTS**|**WORKING PRINCIPLE**|**LINKS**|
 |--|--|--|--|
 |1|MOTOR ,CONVEYOR BELTS,BATTERY, SENSORS(BOX LOADING CONVEYOR)|HERE THE LOADS ARE SENSED AND CONVEYORS PUTS IT ON THE DESIRED LOCATION|https://youtu.be/IenYzlsAcU4|
 |2|MOTORS,PNEUMATIC TYRE,CONVEYOR BELT,AUTOMATED SENSORS(BAG STACKER)|THERE IS A USE OF HYDRAULICS AND LOADED TO CONVEYOR BELT .AUTOMATED SENSING MACHINE SENSES LOAD AND  GOODS ARE SHIFTED TO DESIRED LOCATION|https://youtu.be/ZRFrH3|
@@ -238,8 +271,8 @@ TABLE NAME:EXISTING SOLUTIONS
 |4|BODY ,OVERHEAD GUARD AND HYDRAULIC LIFT,MAST,CARRIAGE|HERE WITH THERE IS A USE OF HYDRAULIC AND WITH THE HELP OF THAT THE MACHINE IS LOADED AND PLACED IN A DESIRED LOCATION|https://youtu.be/ZcATrAwOG64|
 
 
-DIY PROJECTS
-1.DIY CRANE (https://funprojects.blog/2017/04/10/arduino-crane/)
+**DIY PROJECTS**
+1.**DIY CRANE** (https://funprojects.blog/2017/04/10/arduino-crane/)
 A crane is a type of machine, generally equipped with a hoist rope, wire ropes or chains, and sheaves, that can be used both to lift and lower materials and to move them horizontally. It is mainly used for lifting heavy things and transporting them to other places. The device uses one or more simple machines to create mechanical advantage and thus move loads beyond the normal capability of a human. Cranes are commonly employed in the transport industry for the loading and unloading of freight, in the construction industry for the movement of materials, and in the manufacturing industry for the assembling of heavy equipment.
 
 ![diy crane](https://i.ytimg.com/vi/Ix5G24kvWZc/maxresdefault.jpg)
@@ -311,7 +344,7 @@ The load backrest is designed to keep the load from falling toward the driver. T
 FORKS:
 The forks are long extensions (like arms) that are attached to the carriage. They are used to support the load from the bottom. They come in a variety of widths and adjust from right to left on the carriage.
 
-5.PICK AND PLACE(https://www.instructables.com/id/Pick-Place-Robot/)
+5.**PICK AND PLACE**(https://www.instructables.com/id/Pick-Place-Robot/)
 
 This robot is designed to lift heavy weights. It can be used in Hazardous condition. It is solar powered and can be manually charged. It is operated by RC remote because it can operate up to 1km range.
 
@@ -324,7 +357,7 @@ Early feeder heads were much bulkier, and as a result it was not designed to be 
 Conveyor belt
 Through the middle of the machine there is a conveyor belt, along which blank PCBs travel, and a PCB clamp in the center of the machine. The PCB is clamped, and the nozzles pick up individual components from the feeders/trays, rotate them to the correct orientation and then place them on the appropriate pads on the PCB with high precision. High end machines can have multiple conveyors to produce multiple same or different kind of products simultaneously.
 
-|COMPONENTS|COST ESTIMATION|SOURCE|
+|**COMPONENTS**|**COST ESTIMATION**|**SOURCE**|
 |--|--|--|
 |CONVEYOR BELT|299/-|https://www.amazon.in/Pieces-Pulley-Wheels-48inch-TechDelivers/dp/B07J44TJD7/ref=sr_1_1?crid=2LK83ZHO5JS8D&keywords=conveyor+belt+for+project&qid=1568018469&s=gateway&sprefix=CONVEYOR+%2Caps%2C361&sr=8-1|
 |DC MOTOR|149/-|https://www.amazon.in/Generic-E_14009429-Gearmotor-Arduino-14009429Mg/dp/B01DAA6DD4/ref=sr_1_1?crid=2WSNKYYYTRNK7&keywords=dc+motors+for+project&qid=1568018548&s=gateway&sprefix=DC+MOTOR%2Caps%2C341&sr=8-1|
@@ -339,7 +372,7 @@ Through the middle of the machine there is a conveyor belt, along which blank PC
 
 
 
-REFERENCES
+**REFERENCES**
 1. 1.-https://www.kimberleyports.wa.gov.au 
 1. 1.-https://www.seweurodrive.de
 1. 1.-https://www.seweurodrive.de
