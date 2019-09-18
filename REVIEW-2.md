@@ -1,0 +1,63 @@
+## INPUTS AND OUTPUTS
+|SL NO.|INPUTS|SL NO.|OUTPUTS|
+|--|--|--|--|
+|1.|Electrical Energy|1.|Mechanical Energy|
+|2.|Input Instructions|2.|Output Acknowledgement|
+|3.|Input Material|3.|Output Material|
+|4.|Input Weight Limit|4.|Output Alarm System|
+|5.|Input Obstacles|5.|Output Sensing|
+
+## BLACK BOX
+
+|SL NO.|INPUT| |OUTPUT|
+|--|--|--|--|
+|1.|Input Electrical Energy| |Output Mechanical Energy|
+|2.|Input Weight Limit| |Output Alarm|
+|3.|Input Bricks|SYSTEM|Output Loading and Unloading of Bricks|
+|4.|Input Instructions| |Output Acknowledgment|
+|5.|Input Obstacles| |Output Sensing|
+
+## FUNCTIONS
+
+|SL NO.|FUNCTIONS|
+|--|--|
+|1.|Taking Input|
+|2.|Loading|
+|3.|Unloading|
+|4.|Mobility|
+|5.|Sensing|
+|6.|Alarm System|
+|7.|Acknowledgement|
+
+
+| |Taking Input| |
+|--|--|--|
+|Steps|User Actions|System Behaviour|
+|1.|Switch On the System|System Switches On|
+|2.|Input Weight Limit|Display Weight Limit|
+|3.|Input Data|Accept Data|
+|4.|Input Bricks|Displays Weight|
+
+| |Loading| |
+|--|--|--|
+|Steps|User Actions|System Behaviour|
+|1.| |System Loads Bricks |
+|2.| |System Moves to the Specific Location|
+
+| |Unloading| |
+|--|--|--|
+|Steps|User Actions|System Behaviour|
+|1.| |System Reaches the Specific Location|
+|2.| |System Unloads the Bricks|
+|3.| |System Notifies The User|
+ 
+
+
+
+
+
+
+
+
+
+
