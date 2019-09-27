@@ -30,26 +30,31 @@
 |7.|Acknowledgement|
 
 
-| |Taking Input| |
-|--|--|--|
-|Steps|User Actions|System Behaviour|
-|1.|Switch On the System|System Switches On|
-|2.|Input Weight Limit|Display Weight Limit|
-|3.|Input Data|Accept Data|
-|4.|Input Bricks|Displays Weight|
+| |Taking Input| | |
+|--|--|--|--|
+|Steps|User Actions|Steps|System Behaviour|
+|1.|Switch On the System|
+| ||2.|System Switches On|
+|3.|Input Weight Limit|
+|||4.|Display Weight Limit|
+|5.|Input Data|
+|||6.|Accepts Data|
+|7.|Input Bricks|
+|||8.|Senses Bricks|
+|||9.|Displays Weight|
 
-| |Loading| |
-|--|--|--|
-|Steps|User Actions|System Behaviour|
-|1.| |System Loads Bricks |
-|2.| |System Moves to the Specific Location|
+| |Loading| | |
+|--|--|--|--|
+|Steps|User Actions|Steps|System Behaviour|
+|||1.|System Loads Bricks |
+|||2.|System Moves to the Specific Location|
 
-| |Unloading| |
-|--|--|--|
-|Steps|User Actions|System Behaviour|
-|1.| |System Reaches the Specific Location|
-|2.| |System Unloads the Bricks|
-|3.| |System Notifies The User|
+| |Unloading| | |
+|--|--|--|--|
+|Steps|User Actions|Steps|System Behaviour|
+|||1.|System Reaches the Specific Location|
+|||2.|System Unloads the Bricks|
+|||3.|System Notifies The User|
  
 
 
