@@ -46,7 +46,7 @@
 | |Loading| | |
 |--|--|--|--|
 |Steps|User Actions|Steps|System Behaviour|
-|||1.|System Loads Bricks |
+|||1.|System Loads Bricks|
 |||2.|System Moves to the Specific Location|
 
 | |Unloading| | |
