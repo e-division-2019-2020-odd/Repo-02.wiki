@@ -1,9 +1,9 @@
 **Identified and prioritised objectives:**
-1. one
-1. two
-1. three
-1. four
-1. five
+1. Safety
+1. Ease of use
+1. Portability
+1. Use of standard parts
+1. Cost
 
 
 
@@ -12,21 +12,21 @@
 
 |**OBJECTIVES**|**WEIGHTAGE**|
 |--|--|
-|              |             |
-|              |             |
-|              |             |
-|              |             |
-|              |             |
+|Safety |9|
+|Ease of use|7|
+|Portability|5|
+|Use of standard parts|3|
+|Cost|2|
 
 **PUGH CHART**
 
-|**oBJECTIVES**|**DESIGN IDEA 1**|**DESIGN IDEA 2**|**DESIGN IDEA 3**|**DESIGN IDEA 4**|
+|**OBJECTIVES**|**DESIGN IDEA 1**|**DESIGN IDEA 2**|**DESIGN IDEA 3**|**DESIGN IDEA 4**|
 |--|--|--|--|--|
-|one  |  |    |    |     |
-|two  |  |    |    |     |
-|three|  |    |    |     |
-|four |  |    |    |     |
-|five |  |    |    |     |
+|Safety|  |    |    |     |
+|Ease of use |  |    |    |     |
+|Portability|  |    |    |     |
+|Use of standard parts|  |    |    |     |
+|Cost|  |    |    |     |
 |+SCORE|  |   |    |     |
 |-SCORE|   |   |     |    |
 |TOTAL|   |    |     |     |
@@ -39,41 +39,41 @@ The best design selected is 2.
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|safety |  |  |
+|Ease of use|  |  |
+|Portability  |  |  |
+|Use of standard parts|  |  |
+|Cost|  |  |
 
 **DESIGN 2**
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|   |   |    |
-|   |   |    |
-|    |    |    |
-|    |   |    |
-|     |    |   |
+|Safety|   |    |
+|Ease of use|   |    |
+|Portability|    |    |
+|Use of standard parts|   |    |
+|Cost|    |   |
 
 **DESIGN 3**
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|   |   |    |
-|   |   |    |
-|    |    |    |
-|    |   |    |
-|     |    |   |
+|Safety|   |    |
+|Ease of use|   |    |
+|Portability|    |    |
+|Use of standard parts|   |    |
+|Cost|    |   |
 
 **DESIGN 4**
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|   |   |    |
-|   |   |    |
-|    |    |    |
-|    |   |    |
-|     |    |   |
+|safety|   |    |
+|Ease of use|   |    |
+|Portability|    |    |
+|Use of standard parts|   |    |
+|Cost|    |   |
 
 
 
