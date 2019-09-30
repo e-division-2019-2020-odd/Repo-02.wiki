@@ -39,42 +39,42 @@ The best design selected is 2.
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|safety |  |  |
-|Ease of use|  |  |
-|Portability  |  |  |
-|Use of standard parts|  |  |
-|Cost|  |  |
+|safety |  |DATUM|
+|Ease of use|  |DATUM|
+|Portability  |  |DATUM|
+|Use of standard parts|  |DATUM|
+|Cost|  |DATUM|
 
 **DESIGN 2**
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
 |Safety|   | Loading and unloading is safer in this design as the goods are held safely by load holder and there are no sharp edges   |
-|Ease of use|   | Work done is manaually using aurdino and motors   |
+|Ease of use|   | Manually work is done ,using aurdino and motors   |
 |Portability|    |  Can be Moved from one place to another with the help of chessi connected with motors  |
 |Use of standard parts|   | Most of the parts are commonly used in mechanisms   |
-|Cost|    |  Maintainance cost is  not so high when compared to the other designs
+|Cost|    |  Maintenance cost is  not so high when compared to the other designs
  |
 
 **DESIGN 3**
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|Safety|   |    |
-|Ease of use|   |    |
-|Portability|    |    |
-|Use of standard parts|   |    |
-|Cost|    |   |
+|Safety|   |  Loading and unloading is not safer as it contains sharp edge and might harm  |
+|Ease of use|   | It is a semiautomatic machine which requires labourers to get the work completed  |
+|Portability|    |  It can move from one place to another   |
+|Use of standard parts|   | Most of the parts are not commonly used in mechanis   |
+|Cost|    |  Maintenance cost is high when compared to other designs |
 
 **DESIGN 4**
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|safety|   |    |
-|Ease of use|   |    |
-|Portability|    |    |
-|Use of standard parts|   |    |
-|Cost|    |   |
+|safety|   | loading and unloading is not safer as it contain sharp edges  |
+|Ease of use|   |  work done is automatically and their is requirement of labourers   |
+|Portability|    | It cannot be moved from one place to other    |
+|Use of standard parts|   |  Most of the parts are commonly used  |
+|Cost|    | Maintenance cost is bit high   |
 
 
 
