@@ -63,7 +63,7 @@ The best design selected is 2.
 |Safety|   |  Loading and unloading is not safer as it contains sharp edge and might harm  |
 |Ease of use|   | It is a semiautomatic machine which requires labourers to get the work completed  |
 |Portability|    |  It can move from one place to another   |
-|Use of standard parts|   | Most of the parts are not commonly used in mechanis   |
+|Use of standard parts|   | Most of the parts are not commonly used in mechanism   |
 |Cost|    |  Maintenance cost is high when compared to other designs |
 
 **DESIGN 4**
@@ -73,7 +73,7 @@ The best design selected is 2.
 |safety|   | loading and unloading is not safer as it contain sharp edges  |
 |Ease of use|   |  work done is automatically and their is requirement of labourers   |
 |Portability|    | It cannot be moved from one place to other    |
-|Use of standard parts|   |  Most of the parts are commonly used  |
+|Use of standard parts|   |  Most of the parts are commonly used in mechanism  |
 |Cost|    | Maintenance cost is bit high   |
 
 
