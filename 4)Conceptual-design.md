@@ -69,6 +69,10 @@ DESIGN 3
 
 ![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/design%203.jpg?raw=true)
 
+DESIGN 4
+
+![4](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/design%204.jpg?raw=true)
+
 
 
 
