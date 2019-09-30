@@ -55,7 +55,8 @@
 |||1.|System Reaches the Specific Location|
 |||2.|System Unloads the Bricks|
 |||3.|System Notifies The User|
- 
+
+
 DESIGN 1
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/design%201.jpg?raw=true)
