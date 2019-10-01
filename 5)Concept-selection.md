@@ -50,7 +50,7 @@ The best design selected is 2.
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
 |Safety|   | Loading and unloading is safer in this design as the goods are held safely by load holder and there are no sharp edges   |
-|Ease of use|   | Manually work is done ,using aurdino and motors   |
+|Ease of use|   | work done is automatically ,using aurdino and motors   |
 |Portability|    |  Can be Moved from one place to another with the help of chessi connected with motors  |
 |Use of standard parts|   | Most of the parts are commonly used in mechanisms   |
 |Cost|    |  Maintenance cost is  not so high when compared to the other designs
@@ -71,7 +71,7 @@ The best design selected is 2.
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
 |safety|   | loading and unloading is not safer as it contain sharp edges  |
-|Ease of use|   |  work done is automatically and their is requirement of labourers   |
+|Ease of use|   |  work done is manually and their is requirement of labourers   |
 |Portability|    | It cannot be moved from one place to other    |
 |Use of standard parts|   |  Most of the parts are commonly used in mechanism  |
 |Cost|    | Maintenance cost is bit high   |
