@@ -22,16 +22,17 @@
 
 |**OBJECTIVES**|**DESIGN IDEA 1**|**DESIGN IDEA 2**|**DESIGN IDEA 3**|**DESIGN IDEA 4**|
 |--|--|--|--|--|
-|Safety| Datum |    |    |     |
-|Ease of use |Datum  |    |    |     |
-|Portability|Datum  |    |    |     |
-|Use of standard parts|Datum  |    |    |     |
-|Cost| 00 |    |    |     |
-|+SCORE| - |   |    |     |
-|-SCORE|- |   |     |    |
-|TOTAL| 00  |    |     |     |
+|Safety(9)| Datum |  ++  | +   |   +  |
+|Ease of use(7) |Datum  | -   |  ++  |   +  |
+|Portability(5)|Datum  | ++   |  +  |  -- |
+|Use of standard parts(3)|Datum  | ++   |  --  | - |
+|Cost(2)| 00 |  +  |   -- | - |
+|+SCORE| - |36(+) |  28(+)  |  16(+)   |
+|-SCORE|- | 7(-)  |  10(-)   |  15(-)  |
+|TOTAL| 00  | 29   |   18  |   1  |
 
 The best design selected is 2.
+
 
 **JUSTIFICATIONS**
 
