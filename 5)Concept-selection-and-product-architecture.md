@@ -98,7 +98,7 @@
 
 ### Component Hierarchy:
 
-![c](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/component%20heirachy)%20(1).png?raw=true)
+![c](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/component%20hirearchy.jpg?raw=true)
 
     
 
