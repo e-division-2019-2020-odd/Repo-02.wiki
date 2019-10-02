@@ -109,13 +109,28 @@
 
 ### 1.User input system:
 
-|INPUT|LOADING AND UNLOADING SYSTEM|NOTIFICATION|
+|INPUT|LOADING AND UNLOADING SYSTEM|NOTIFICATION SYSTEM|
 |--|--|--|
 |Material|1|0|
 |Data|0|0|
 |Energy|1|1|
+
+### 2.Loading and Unloading system:
+
+|INPUT|USER INPUT SYSTEM|NOTIFICATION SYSTEM|
+|--|--|--|
+|Material|0|0|
+|Data|0|1|
+|Energy|0|1|
  
 
+### 3.Notification system:
+
+|INPUT|USER INPUT SYSTEM|LOADING AND UNLOADING SYSTEM|
+|--|--|--|
+|Material|0|1|
+|Data|1|0|
+|Energy|0|1|
 
 
 
