@@ -79,9 +79,42 @@
 
 **PRODUCT ARCHITECTURE**
 
-Selected design:Design 2
+ ### Selected design: Design 2
 
 ![2](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/design%202.jpg?raw=true)
+
+
+
+### Identified list of subsystems:
+
+1.Input unit. 
+
+2.Loading unit. 
+
+3.Unloading unit. 
+
+4.Acknowledgement. 
+
+
+### Component Hierarchy:
+
+    
+
+
+
+
+
+
+### System Interaction details table:
+
+### 1.User input system:
+
+|INPUT|LOADING AND UNLOADING SYSTEM|NOTIFICATION|
+|--|--|--|
+|Material|1|0|
+|Data|0|0|
+|Energy|1|1|
+ 
 
 
 
