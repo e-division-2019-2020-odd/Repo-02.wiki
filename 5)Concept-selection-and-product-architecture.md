@@ -85,6 +85,8 @@
 
 **CLUSTERING OF SUBSYSTEM**
 
+![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/c%20of%20fun.PNG?raw=true)
+
 
 
 ### Identified list of subsystems:
