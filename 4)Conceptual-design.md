@@ -60,6 +60,10 @@
 
 ![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/glass%20box.jpg?raw=true)
 
+**MORPHOLOGICAL CHART**
+
+![8](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/morpho%20git.jpg?raw=true)
+
 
 DESIGN 1
 
