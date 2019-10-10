@@ -148,8 +148,11 @@
 |Material|0|1|
 |Data|1|0|
 |Energy|0|1|
+### Justification:
 1.No material is going to user input system whereas after loading material is transferred is going to loading and unloading subsystem.
+
 2.Data is transferred from notification to user input subsystem but not to loading and unloading system.
+
 3.No energy is transferred from notification subsystem to user input subsystem  whereas energy is required to notify after loading and unloading is done.
  
 
