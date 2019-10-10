@@ -120,6 +120,12 @@
 |Material|1|0|
 |Data|0|0|
 |Energy|1|1|
+### Justification:
+1.Material to load is given by user input system to loading and unloading system and no material is going to notification system.
+
+2.No data is transferred to both the system.
+
+3.Energy is required for both the subsystems.
 
 ### 2.Loading and Unloading system:
 
@@ -128,7 +134,12 @@
 |Material|0|0|
 |Data|0|1|
 |Energy|0|1|
- 
+### Justification:
+1.No material is going to both the subsytems.
+
+2.No data is given to user input subsytem whereas data is transferred to notification system i.e., information is sent.
+
+3.No energy is sent to user input subsytem whereas notification subsystem needs energy indication.
 
 ### 3.Notification system:
 
@@ -137,6 +148,10 @@
 |Material|0|1|
 |Data|1|0|
 |Energy|0|1|
+1.No material is going to user input system whereas after loading material is transferred is going to loading and unloading subsystem.
+2.Data is transferred from notification to user input subsystem but not to loading and unloading system.
+3.No energy is transferred from notification subsystem to user input subsystem  whereas energy is required to notify after loading and unloading is done.
+ 
 
 
 
