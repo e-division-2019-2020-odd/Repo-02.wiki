@@ -22,14 +22,14 @@
 
 |**OBJECTIVES**|**DESIGN IDEA 1**|**DESIGN IDEA 2**|**DESIGN IDEA 3**|**DESIGN IDEA 4**|
 |--|--|--|--|--|
-|Safety(9)| Datum |  ++  | +   |   +  |
+|Safety(9)| Datum |  +  | ++   |   +  |
 |Ease of use(7) |Datum  | -   |  ++  |   +  |
-|Portability(5)|Datum  | ++   |  +  |  -- |
-|Use of standard parts(3)|Datum  | ++   |  --  | - |
-|Cost(2)| 00 |  +  |   -- | - |
-|+SCORE| - |36(+) |  28(+)  |  16(+)   |
-|-SCORE|- | 7(-)  |  10(-)   |  15(-)  |
-|TOTAL| 00  | 29   |   18  |   1  |
+|Portability(5)|Datum  | +  |  ++ |  -- |
+|Use of standard parts(3)|Datum  | --  |  ++  | - |
+|Cost(2)| 00 |  --  |   + | - |
+|+SCORE| - |23(+) |  33(+)  |  16(+)   |
+|-SCORE|- | 11(-)  |  10(-)   |  15(-)  |
+|TOTAL| 00  | 12   |   18  |   1  |
 
 
 
@@ -50,22 +50,22 @@
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|Safety|   | Loading and unloading is safer in this design as the goods are held safely by load holder and there are no sharp edges   |
-|Ease of use|   | work done is automatically ,using aurdino and motors   |
+|Safety|   |  Loading and unloading is not safer as it contains sharp edge and might harm |
+|Ease of use|   |  It is a semiautomatic machine which requires labourers to get the work completed |
 |Portability|    |  Can be Moved from one place to another with the help of chessi connected with motors  |
-|Use of standard parts|   | Most of the parts are commonly used in mechanisms   |
-|Cost|    |  Maintenance cost is  not so high when compared to the other designs
+|Use of standard parts|   | Most of the parts are  not commonly used in mechanisms   |
+|Cost|    |  Maintenance cost is   high when compared to the other designs
  |
 
 **DESIGN 3**
 
 |**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**|
 |--|--|--|
-|Safety|   |  Loading and unloading is not safer as it contains sharp edge and might harm  |
-|Ease of use|   | It is a semiautomatic machine which requires labourers to get the work completed  |
-|Portability|    |  It can move from one place to another   |
-|Use of standard parts|   | Most of the parts are not commonly used in mechanism   |
-|Cost|    |  Maintenance cost is high when compared to other designs |
+|Safety|   |  Loading and unloading is safer in this design as the goods are held safely  |
+|Ease of use|   | work done is automatically ,by bluetooth model HC-05 |
+|Portability|    |  It can be moved easily from one place to another place   |
+|Use of standard parts|   | Most of the parts are commonly used in mechanism   |
+|Cost|    |  Maintenance cost is not so high when compared to other designs |
 
 **DESIGN 4**
 
@@ -160,6 +160,10 @@
 
 
 
+
+
+
+ 
 
 
 
