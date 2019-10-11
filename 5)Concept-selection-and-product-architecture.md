@@ -102,6 +102,8 @@
 
 ### Component Hierarchy:
 
+![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/component%20final%20hierarchy.PNG?raw=true)
+
 
 
     
