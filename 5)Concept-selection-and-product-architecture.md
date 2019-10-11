@@ -79,9 +79,9 @@
 
 **PRODUCT ARCHITECTURE**
 
- ### Selected design: Design 2
+ ### Selected design: Design 3
 
-![2](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/design%202.jpg?raw=true)
+![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/design%203.jpg?raw=true)
 
 **CLUSTERING OF SUBSYSTEM**
 
