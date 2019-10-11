@@ -22,14 +22,14 @@
 
 |**OBJECTIVES**|**DESIGN IDEA 1**|**DESIGN IDEA 2**|**DESIGN IDEA 3**|**DESIGN IDEA 4**|
 |--|--|--|--|--|
-|Safety(9)| Datum |  +  | ++   |   +  |
-|Ease of use(7) |Datum  | -   |  ++  |   +  |
-|Portability(5)|Datum  | +  |  ++ |  -- |
-|Use of standard parts(3)|Datum  | --  |  ++  | - |
-|Cost(2)| 00 |  --  |   + | - |
-|+SCORE| - |23(+) |  33(+)  |  16(+)   |
-|-SCORE|- | 11(-)  |  10(-)   |  15(-)  |
-|TOTAL| 00  | 12   |   18  |   1  |
+|Safety(9)| Datum | +  |  ++  | -    |
+|Ease of use(7) |Datum  | +  |  ++ |  +   |
+|Portability(5)|Datum  |0  |  + | - |
+|Use of standard parts(3)|Datum  |  - | +  |  +|
+|Cost(2)| 00 | --   |  0 | + |
+|+SCORE| 00 |16(+) |  40(+) |    12(+) |
+|-SCORE|00 |7(-) |  0(-)   | 14(-)  |
+|TOTAL| 00  |  9|  40  |  -2  |
 
 
 
