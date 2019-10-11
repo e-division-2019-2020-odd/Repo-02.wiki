@@ -62,7 +62,7 @@
 
 **MORPHOLOGICAL CHART**
 
-![8](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/morpho%20git.jpg?raw=true)
+![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/morpho%20final.PNG?raw=true)
 
 
 DESIGN 1
