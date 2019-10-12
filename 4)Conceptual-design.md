@@ -58,7 +58,7 @@
 
 **GLASS BOX**
 
-![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/glass%20box.jpg?raw=true)
+![s](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/glass%20box%20final.PNG?raw=true)
 
 **MORPHOLOGICAL CHART**
 
