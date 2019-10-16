@@ -39,14 +39,15 @@ ROLL NO:515
 
 ![2](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Arm%20mast%201.PNG?raw=true)
 
+(mast2)
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/mast%204%20with%20dimensions.PNG?raw=true)
 
 
 ### BILL OF MATERIALS:
 |SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
-|1.|Mast 1|Aluminium|20*14|4|Cutting|
-|2.|Mast 2|Aluminium|   |1|cutting|
+|1.|Mast 1|Aluminium|20*14|4|Cutting and welding|
+|2.|Mast 2|Aluminium|   |1|cutting and welding|
 
 
 
