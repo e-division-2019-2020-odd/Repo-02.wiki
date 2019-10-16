@@ -67,7 +67,12 @@ ROLL.NO:538
 
 
 ##BILL MATERIALS:
-|SL.NO|Part name|Material with the part is made up of|Description about part|Quantity required|Fabrication process       if needed
+|SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process       
+if needed|
 |--|--|--|--|--|--|
 |1.|
-|2.| 
+|2.|
+### FLOW CHART:
+### CIRCUIT DIAGRAM: 
+
+ 
