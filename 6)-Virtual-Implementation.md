@@ -5,6 +5,10 @@ ROLL NO: 521
 
 ### 3D MODEL:
 
+![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/wheels.PNG?raw=true)
+
+
+
 
 
 ### BILL OF MATERIALS:
