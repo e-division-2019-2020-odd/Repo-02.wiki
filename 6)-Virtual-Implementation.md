@@ -28,7 +28,7 @@ ROLL NO: 521
 
 
 
-## SUB SYSTEM 2: SQUARE ALUMINIUM ROD
+## SUB SYSTEM 2: mast
 NAME: NAVEEN
 
 ROLL NO:515
@@ -39,8 +39,10 @@ ROLL NO:515
 ### BILL OF MATERIALS:
 |SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
-|1.|Square aluminium tube|Aluminium|20*14|4|Cutting|
-|2.|Round aluminium tube|Aluminium|10mm of 20cm|2|-|
+|1.|Mast|Aluminium|20*14|4|Cutting|
+
+
+
 
 ### FLOW CHART:
 
