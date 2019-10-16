@@ -11,8 +11,8 @@ ROLL NO: 521
 
 |SL.NO|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
-|1.|
-|2.|
+|1.|Base|playwood|L=297mm,B=210mm,thickness=4mm|  |  |
+|2.|Wheel|plastic|
 
 
 
