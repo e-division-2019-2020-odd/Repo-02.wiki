@@ -54,11 +54,13 @@ ROLL NO:528
 
 ## 3D MODEL:
 
+
+
 ## BILL MATERIALS:
 |SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
-|1.|
-|2.|
+|1.|Fork|Acrylic sheet |L=87mm,B=157.9,Thickness=10mm|2|cutting|
+|2.|Mast guard|Acrylic sheet |L=32mm,B=140mm,Thickness=3mm|1|cutting|
 
 ### FLOW CHART:
 
