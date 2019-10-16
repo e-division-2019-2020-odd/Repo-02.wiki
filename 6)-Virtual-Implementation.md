@@ -66,13 +66,13 @@ ROLL.NO:538
 ### 3D MODEL:
 
 
-##BILL MATERIALS:
-|SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process       
-if needed|
-|--|--|--|--|--|--|
-|1.|
-|2.|
+## BILL MATERIALS:
+ 
+ |1.|
+ |2.|
+
 ### FLOW CHART:
+
 ### CIRCUIT DIAGRAM: 
 
  
