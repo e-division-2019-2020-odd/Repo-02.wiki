@@ -56,6 +56,8 @@ ROLL NO:528
 
 ![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/fork2.PNG?raw=true)
 
+![4](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Mast%20guard.PNG?raw=true)
+
 
 
 ## BILL MATERIALS:
