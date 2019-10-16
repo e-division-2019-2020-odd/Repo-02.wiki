@@ -64,3 +64,10 @@ NAME: SUDARSHAN
 
 ROLL.NO:538
 ### 3D MODEL:
+
+
+##BILL MATERIALS:
+|SL.NO|Part name|Material with the part is made up of|Description about part|Quantity required|Fabrication process       if needed
+|--|--|--|--|--|--|
+|1.|
+|2.| 
