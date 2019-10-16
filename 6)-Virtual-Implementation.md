@@ -66,6 +66,8 @@ ROLL NO:528
 
 ![4](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Mast%20guard.PNG?raw=true)
 
+![2](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/mast%20guard%20with%20dimension.PNG?raw=true)
+
 
 
 ## BILL MATERIALS:
