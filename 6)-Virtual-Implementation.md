@@ -54,6 +54,8 @@ ROLL NO:528
 
 ## 3D MODEL:
 
+![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/fork2.PNG?raw=true)
+
 
 
 ## BILL MATERIALS:
