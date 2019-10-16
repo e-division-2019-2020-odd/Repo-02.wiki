@@ -60,7 +60,7 @@ ROLL NO:528
 
 ## 3D MODEL:
 
-![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/fork2.PNG?raw=true)
+![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/fork%20with%20dimension.PNG?raw=true)
 
 ![4](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Mast%20guard.PNG?raw=true)
 
