@@ -24,7 +24,7 @@ ROLL NO: 521
 
 ### FLOW CHART:
 
-### CIRCUIT DIAGRAM:
+
 
 
 
@@ -54,7 +54,7 @@ ROLL NO:515
 
 ### FLOW CHART:
 
-### CIRCUIT DIAGRAM:
+
 
 
 ## SUB SYSTEM 3: FORK
@@ -82,7 +82,7 @@ ROLL NO:528
 
 ### FLOW CHART:
 
-### CIRCUIT DIAGRAM:
+
 
 
 ## SUB SYSTEM 4: BODY OF FORKLIFT
@@ -99,6 +99,14 @@ ROLL.NO:538
 
 ### FLOW CHART:
 
-### CIRCUIT DIAGRAM: 
+
+
+
+
+
+
+**### CIRCUIT DIAGRAM:** 
+
+![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Schema.png?raw=true)
 
  
