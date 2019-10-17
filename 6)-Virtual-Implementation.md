@@ -4,7 +4,7 @@ NAME: SAINATH
 ROLL NO: 521
 
 
-**3D MODEL:**
+**3D MODEL**
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/wheels.PNG?raw=true)
 
@@ -35,7 +35,7 @@ NAME: NAVEEN
 
 ROLL NO:515
 
- **3D MODEL:**
+ **3D MODEL**
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Arm%20mast%203.PNG?raw=true)
 
@@ -65,7 +65,7 @@ NAME: PRIYANKA
 
 ROLL NO:528
 
-**3D MODEL:**
+**3D MODEL**
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/fork%20with%20dimension.PNG?raw=true)
 
@@ -99,6 +99,8 @@ ROLL.NO:538
 |--|--|--|--|--|--|
  |1.|
  |2.|
+
+
 
 |Components|Cost in Rs|
 |--|--|
