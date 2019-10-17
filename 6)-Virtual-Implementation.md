@@ -3,7 +3,7 @@ NAME: SAINATH
 
 ROLL NO: 521
 
-### 3D MODEL:
+**3D MODEL:**
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/wheels.PNG?raw=true)
 
@@ -33,7 +33,7 @@ NAME: NAVEEN
 
 ROLL NO:515
 
-### 3D MODEL:
+ **3D MODEL:**
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Arm%20mast%203.PNG?raw=true)
 
@@ -62,7 +62,7 @@ NAME: PRIYANKA
 
 ROLL NO:528
 
-## 3D MODEL:
+**3D MODEL:**
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/fork%20with%20dimension.PNG?raw=true)
 
@@ -89,15 +89,15 @@ ROLL NO:528
 NAME: SUDARSHAN
 
 ROLL.NO:538
-### 3D MODEL:
+ **3D MODEL:**
 
 
 ## BILL MATERIALS:
- 
+|SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
+|--|--|--|--|--|--|
  |1.|
  |2.|
 
-### FLOW CHART:
 
 
 
@@ -105,7 +105,8 @@ ROLL.NO:538
 
 
 
-**### CIRCUIT DIAGRAM:** 
+
+** CIRCUIT DIAGRAM:** 
 
 ![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Schema.png?raw=true)
 
