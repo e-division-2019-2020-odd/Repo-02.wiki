@@ -3,6 +3,7 @@ NAME: SAINATH
 
 ROLL NO: 521
 
+
 **3D MODEL:**
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/wheels.PNG?raw=true)
@@ -30,6 +31,7 @@ ROLL NO: 521
 
 ## SUB SYSTEM 2: mast
 NAME: NAVEEN
+
 
 ROLL NO:515
 
@@ -60,13 +62,12 @@ ROLL NO:515
 ## SUB SYSTEM 3: FORK
 NAME: PRIYANKA
 
+
 ROLL NO:528
 
 **3D MODEL:**
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/fork%20with%20dimension.PNG?raw=true)
-
-
 
 ![4](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Mast%20guard.PNG?raw=true)
 
@@ -89,6 +90,7 @@ ROLL NO:528
 NAME: SUDARSHAN
 
 ROLL.NO:538
+
  **3D MODEL:**
 
 
@@ -98,7 +100,21 @@ ROLL.NO:538
  |1.|
  |2.|
 
-
+|Components|Cost in Rs|
+|--|--|
+|Aurdino mega|  |
+|3*smart car robot motor|393|
+|4*smart car robot wheel|156|
+|2*small servo SG90|210|
+|2*small H-bridge L298N|250|
+|Bluetooth Module Hc-05|240|
+|3*11*4mm bearing|  |
+|7.4V Lipo battery|772|
+|15*15 mm aluminium tube(2*20cm,2*14cm)|120|
+|GT2 belt approximately 40cm|250|
+|Plywood 4mm|330|
+|M3 screw and nuts|  |
+|small amount of several others nuts and bolts|  |
 
 
 
