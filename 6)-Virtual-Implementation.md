@@ -81,6 +81,8 @@ ROLL NO:528
 |--|--|--|--|--|--|
 |1.|Fork|Acrylic sheet |L=87mm,B=157.9,Thickness=10mm|2|cutting|
 |2.|Mast guard|Acrylic sheet |L=32mm,B=140mm,Thickness=3mm|1|cutting|
+|3.|Dc motor|-|D=28.5mm,L=63mm,W=180gm|  |
+|4.|Gt2 belt|Thermoplastic Polyurethane|approximately 40cm|1|-|
 
 ### FLOW CHART:
 
