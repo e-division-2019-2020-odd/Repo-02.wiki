@@ -20,6 +20,7 @@ ROLL NO: 521
 |--|--|--|--|--|--|
 |1.|Base|playwood|L=297mm,B=210mm,thickness=4mm| 1 |cutting  |
 |2.|Wheel|plastic|40mm*20mm|4|cutting|
+|3|Dc motor|-|D=28.5mm,L=63mm,W=180gm|2|-|
 
 
 
