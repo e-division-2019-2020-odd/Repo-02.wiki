@@ -89,6 +89,12 @@ ROLL NO:528
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/flow%20chart.PNG?raw=true)
 
 
+** CIRCUIT DIAGRAM **
+
+![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Schema.png?raw=true)
+
+
+
 
 
 ## SUB SYSTEM 4: BODY OF FORKLIFT
@@ -107,22 +113,7 @@ ROLL.NO:538
 
 
 
-|Components|Cost in Rs|
-|--|--|
-|Aurdino mega|  |
-|3*smart car robot motor|393|
-|4*smart car robot wheel|156|
-|2*small servo SG90|210|
-|2*small H-bridge L298N|250|
-|Bluetooth Module Hc-05|240|
-|3*11*4mm bearing|  |
-|7.4V Lipo battery|772|
-|15*15 mm aluminium tube(2*20cm,2*14cm)|120|
-|GT2 belt approximately 40cm|250|
-|Plywood 4mm|330|
-|M3 screw and nuts|  |
-|small amount of several others nuts and bolts|  |
-|total|2751|
+
 
 
 
