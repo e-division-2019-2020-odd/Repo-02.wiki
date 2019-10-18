@@ -121,8 +121,5 @@ ROLL.NO:538
 
 
 
-** CIRCUIT DIAGRAM **
-
-![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Schema.png?raw=true)
 
  
