@@ -91,7 +91,9 @@ ROLL NO:528
 
 ** CIRCUIT DIAGRAM **
 
-![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Schema.png?raw=true)
+![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/circuit%20daigram.PNG?raw=true)
+
+
 
 
 
@@ -116,6 +118,11 @@ ROLL.NO:538
 
 
 # INTEGRATION OF SUBSYSTEM:
+
+
+**CIRCUIT DIAGRAM**
+
+![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Schema.png?raw=true)
 
 
 
