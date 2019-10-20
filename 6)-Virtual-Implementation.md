@@ -110,8 +110,12 @@ ROLL.NO:538
 |--|--|--|--|--|--|
  |1.|
  |2.|
+## FLOW CHART:
+## CIRCUIT DIAGRAM:
 
 
+
+# INTEGRATION OF SUBSYSTEM:
 
 
 
