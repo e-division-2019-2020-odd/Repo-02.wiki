@@ -76,7 +76,7 @@ ROLL NO:528
 
 
 
-## BILL MATERIALS:
+## BILL OF MATERIALS:
 |SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
 |1.|Fork|Acrylic sheet |L=87mm,B=157.9,Thickness=10mm|2|cutting|
@@ -107,7 +107,7 @@ ROLL.NO:538
  **3D MODEL:**
 
 
-## BILL MATERIALS:
+## BILL OF MATERIALS:
 |SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
  |1.|
