@@ -115,6 +115,8 @@ ROLL.NO:538
 ### FLOW CHART:
 ### CIRCUIT DIAGRAM:
 
+## FINAL 3D MODEL:
+
 
 ## FINAL BILL OF MATERIALS:
 |SL.No|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
@@ -131,7 +133,7 @@ ROLL.NO:538
 |10.|7.4v Lipo Battery|-|-|1|-|
 
 
-**CIRCUIT DIAGRAM**
+## FINAL CIRCUIT DIAGRAM:
 
 ![3](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/Schema.png?raw=true)
 
