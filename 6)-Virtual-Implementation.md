@@ -108,6 +108,8 @@ ROLL.NO:538
 
  **3D MODEL:**
 
+![456+](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/white%20pallet.PNG?raw=true41/+)
+
 
 
 ![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/rare%20frame.PNG?raw=true)
