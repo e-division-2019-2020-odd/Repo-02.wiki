@@ -57,6 +57,8 @@ ROLL NO:515
 
 ### FLOW CHART:
 
+![2](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/flowchart.PNG?raw=true)
+
 
 
 
