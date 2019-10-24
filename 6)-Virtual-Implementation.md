@@ -109,6 +109,10 @@ ROLL.NO:538
  **3D MODEL:**
 
 
+
+![1](https://github.com/e-division-2019-2020-odd/Repo-02/blob/master/rare%20frame.PNG?raw=true)
+
+
 ### BILL OF MATERIALS:
 |SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
