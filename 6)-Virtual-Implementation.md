@@ -117,8 +117,6 @@ ROLL.NO:538
 ### BILL OF MATERIALS:
 |SL.NO|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
- |1.|
- |2.|
-### FLOW CHART:
-### CIRCUIT DIAGR
+ |1.|Rare Frame|plastic|   |1|cutting|
+ |2.|white pallet|Acrylic sheet|  |1|cutting|
  
