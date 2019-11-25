@@ -6,61 +6,65 @@
 ### c) INTERACTION ASPECT DETAILS:
 
 ### d) PROGRAM:
-void setup() {
-  // put your setup code here, to run once:
-
-  pinMode(11,OUTPUT);
-  pinMode(12,OUTPUT);
-  pinMode(6,OUTPUT);
-  pinMode(7,OUTPUT);
+int revleft4 = 4;       //REVerse motion of Left motor
+int fwdleft5 = 5;       //ForWarD motion of Left motor
+int revright8 = 8;      //REVerse motion of Right motor
+int fwdright9 = 9;      //ForWarD motion of Right motor
+void setup()
+{
   Serial.begin(9600);
+  pinMode(revleft4, OUTPUT);      // set Motor pins as output
+  pinMode(fwdleft5, OUTPUT);
+  pinMode(revright8, OUTPUT);
+  pinMode(fwdright9, OUTPUT);
 }
 
-void loop() {
-   char x=Serial.read();
-  if(x=='1')
-  {
-    digitalWrite(6,HIGH);
-    digitalWrite(7,LOW);
-    digitalWrite(11,HIGH);
-    digitalWrite(12,LOW);
+void loop()
+{
+  char data= Serial.read();
+    if (data=='1')
+    {
+    digitalWrite(fwdright9, HIGH);    // move forward
+    digitalWrite(revright8, LOW);
+    digitalWrite(fwdleft5, HIGH);                                
+    digitalWrite(revleft4, LOW);
+    delay(500);                                                      
+    }
+    else if (data=='2')
+    {
+    digitalWrite(fwdright9, LOW);      //movebackword        
+    digitalWrite(revright8, HIGH);
+    digitalWrite(fwdleft5, LOW);                                
+    digitalWrite(revleft4, HIGH);
     delay(500);
-  }
-  else if(x=='2')
-  {
-    digitalWrite(6,LOW);
-    digitalWrite(7,HIGH);
-    digitalWrite(11,LOW);
-    digitalWrite(12,HIGH);
+    }
+    else if (data=='4')
+    {
+    digitalWrite(fwdright9, LOW);      //moveright        
+    digitalWrite(revright8,LOW);
+    digitalWrite(fwdleft5, HIGH);                                
+    digitalWrite(revleft4, LOW);
     delay(500);
-   
-  }
-  else if(x=='3')
-  {
-    digitalWrite(6,LOW);
-    digitalWrite(7,LOW);
-    digitalWrite(11,HIGH);
-    digitalWrite(12,LOW);
+    }
+    else if (data=='3')
+    {
+    digitalWrite(fwdright9,HIGH);      //moveLEFT        
+    digitalWrite(revright8,LOW);
+    digitalWrite(fwdleft5,LOW);                                
+    digitalWrite(revleft4,LOW);
     delay(500);
-   
-  }
-  else if(x=='4')
-  {
-    digitalWrite(6,HIGH);
-    digitalWrite(7,LOW);
-    digitalWrite(11,LOW);
-    digitalWrite(12,LOW);
+    }
+    else if (data=='5')
+    {
+    digitalWrite(fwdright9, LOW);      //stop      
+    digitalWrite(revright8, LOW);
+    digitalWrite(fwdleft5, LOW);                                
+    digitalWrite(revleft4, LOW);
     delay(500);
-  }
-  else
-  {
-    digitalWrite(6,LOW);
-    digitalWrite(7,LOW);
-    digitalWrite(11,LOW);
-    digitalWrite(12,LOW);
-    delay(500);  
-  }
-  }
+    }
+}
+
+
 
 ### e) BUILT SUBSYSTEM IMAGE:
 
