@@ -1,11 +1,11 @@
 ## SPRINT 1 BUILDING PHASE
-### a) SUB SYSTEM NAME: WHEELS
+### a) SUB SYSTEM NAME: BASE
 
 ### b) FABRICATION PLAN:
+The base includes 4 wheels where 2 DC motors of 100rpm is connected to it. Chassis is used where the wheels are attached to it.
 
-### c) INTERACTION ASPECT DETAILS:
 
-### d) PROGRAM:
+### c) PROGRAM:
 int revleft4 = 4;       //REVerse motion of Left motor
 int fwdleft5 = 5;       //ForWarD motion of Left motor
 int revright8 = 8;      //REVerse motion of Right motor
