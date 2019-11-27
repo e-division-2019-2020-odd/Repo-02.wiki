@@ -1,5 +1,6 @@
 ## SPRINT 1 BUILDING PHASE
-### a) SUB SYSTEM NAME: BASE
+### a) SUB SYSTEM NAME: 
+BASE
 
 ### b) FABRICATION PLAN:
 The base includes 4 wheels where 2 DC motors of 100rpm is connected to it. Chassis is used where the wheels are attached to it.
