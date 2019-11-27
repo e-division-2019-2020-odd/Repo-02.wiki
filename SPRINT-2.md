@@ -84,5 +84,5 @@ void loop()
     }
 }
 
-d) IMAGES OF THE 
+### d) IMAGES OF SPRINT 2:
 
