@@ -1,35 +1,27 @@
 ### MOTOR SIZING
-
-W=10^-2
-
+Total weight=200g=0.2kg
+1/0.2=5
+Diameter=5
+r=2.5
 mu=0.5
 
-Force=mu*weight
+Force=mu*W
+     =0.5*0.2
+     =0.1
 
-     =(0.5)(10^-2)
-F=5*10^-3 kg
+Torque=Force*r
+      =0.1*2.5
+      =1.25
+Factor of safety=1.5
+               =1.25*1.5
+               =1.87
+               =100 rpm
 
-Tl=5*10^-3*5
 
-Tl=0.444
-
-### Ttotal=Tl*Factor of safety(FOS)
-          =0.02*1.5
-### Ttotal=0.03    
-
-Tl=mgD/2
-
- =10^-2*4/2
-
- =0.02kgcm
-
-### RPM>1000
 
 
 ### BATTERY SIZING
-Machine should run for 4 hours
- 
-no of hours= no of motor*Battery size/max load
+0.3A*3 motor
+1.5A*3 hrs=4.5 Ahr  =12V
 
-4=3*x/0.3
-x=40mAH
+12v battery should be used.
