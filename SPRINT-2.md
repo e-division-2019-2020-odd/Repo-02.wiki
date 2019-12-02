@@ -5,7 +5,11 @@ FORKLIFT
 ### b) FABRICATION PLAN:
 The fabrication plan includes aluminium hollow tube,aluminium square tube as the frame for the fork.The fork is fixed between the aluminium hollow tube.Pulley is fixed at the top and DC motor of 100 rpm is fixed at the bottom of the frame. GT2 belt is connected between the pulley and the motor so that there is movement of the fork.
 
-### c) PROGRAM:
+### c) IMAGES OF SPRINT 2:
+![sprint 2](https://user-images.githubusercontent.com/54524952/69962566-4fd40880-1534-11ea-9708-5db5b1d1ee06.jpeg)
+
+
+### d) PROGRAM:
 
 int revleft4 = 4;       //REVerse motion of Left motor
 int fwdleft5 = 5;       //ForWarD motion of Left motor
@@ -84,5 +88,5 @@ void loop()
     }
 }
 
-### d) IMAGES OF SPRINT 2:
+
 
