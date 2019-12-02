@@ -68,3 +68,4 @@ void loop()
 ### d) IMAGES OF SPRINT 1:
 
 
+![sprint 1](https://user-images.githubusercontent.com/54524952/69962278-b0167a80-1533-11ea-8e0e-27a69337eb2c.jpeg)
