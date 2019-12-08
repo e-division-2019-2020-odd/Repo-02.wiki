@@ -5,13 +5,16 @@ BASE
 ### b) FABRICATION PLAN:
 The base includes 4 wheels where 2 DC motors of 100rpm is connected to it. Chassis is used where the wheels are attached to it.
 
+### c) INTERACTION ASPECT DETAILS:
 
-### c) IMAGES OF SPRINT 1:
+
+
+### d) IMAGES OF SPRINT 1:
 
 
 ![sprint 1](https://user-images.githubusercontent.com/54524952/69962278-b0167a80-1533-11ea-8e0e-27a69337eb2c.jpeg)
 
-### d) PROGRAM:
+### e) PROGRAM:
 
 int revleft4 = 4;       //REVerse motion of Left motor
 int fwdleft5 = 5;       //ForWarD motion of Left motor
